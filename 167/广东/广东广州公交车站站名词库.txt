@@ -1,0 +1,9 @@
+'ai'qun'da'sha'zhan 爱群大厦站
+'guang'zhou'da'qiao'di'zhan 广州大桥底站
+'guang'zhou'da'qiao'nan'zhan 广州大桥南站
+'ke'cun'li'jiao'zhan 客村立交站
+'zhong'shan'ba'lu'zhan 中山八路站
+'zhong'shan'ba'lu'zong'zhan 中山八路总站
+'zhu'jiang'guang'chang'zhan 珠江广场站
+'zhu'jiang'guang'chang'zong'zhan 珠江广场总站
+'zhu'ying'zhan 珠影站

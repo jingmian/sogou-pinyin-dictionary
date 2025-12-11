@@ -1,0 +1,15 @@
+'bian'bian'bian 边边边
+'bian'jiao'bian 边角边
+'chui'zhi'ping'fen'xian 垂直平分线
+'dui'ying'bian 对应边
+'dui'ying'ding'dian 对应顶点
+'dui'ying'jiao 对应角
+'jiao'bian'jiao 角边角
+'jiao'jiao'bian 角角边
+'jiao'ping'fen'xian 角平分线
+'jie'san'jiao'xing 解三角形
+'quan'deng 全等
+'quan'deng'san'jiao'xing 全等三角形
+'quan'deng'xing 全等形
+'san'xian'he'yi 三线合一
+'xie'bian'zhi'jiao'bian 斜边直角边

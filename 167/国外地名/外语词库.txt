@@ -1,0 +1,5 @@
+'han'yu 汉语
+'han'yu 韩语
+'ri'yu 日语
+'tai'yu 泰语
+'ying'yu 英语

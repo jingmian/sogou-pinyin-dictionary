@@ -1,0 +1,12 @@
+'bei'da'huo 北大活
+'bei'qu 北区
+'bei'qu'da'xue'sheng'huo'dong'zhong'xin 北区大学生活动中心
+'bei'qu'jiao'yu'chao'shi 北区教育超市
+'dong'da'huo 东大活
+'dong'guan 东馆
+'dong'qu 东区
+'dong'qu'da'xue'sheng'huo'dong'zhong'xin 东区大学生活动中心
+'dong'qu'jiao'yu'chao'shi 东区教育超市
+'nan'guan 南馆
+'xi'guan 西馆
+'xiao'bei'men 小北门

@@ -1,0 +1,5 @@
+'guang'dong'song'shan'zhi'ye'ji'shu'xue'yuan 广东松山职业技术学院
+'guang'zhou'hua'xia'zhi'ye'xue'yuan'tu'shu'guan 广州华夏职业学院图书馆
+'guang'zhou'shi'pin'yao'pin'zhi'ye'xue'yuan'tu'shu'guan 广州食品药品职业学院图书馆
+'hua'nan'li'gong'da'xue'tu'shu'guan 华南理工大学图书馆
+'shao'guan'yi'xue'yuan'tu'shu'guan 韶关医学院图书馆

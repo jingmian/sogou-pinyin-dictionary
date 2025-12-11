@@ -1,0 +1,17 @@
+'an'yuan'men 安远门
+'bei'da'jie 北大街
+'bei'ke'zhan 北客站
+'bei'yuan 北苑
+'da'ming'gong'xi 大明宫西
+'feng'cheng'wu'lu 凤城五路
+'hui'zhan'zhong'xin 会展中心
+'long'shou'yuan 龙首原
+'nan'shao'men 南稍门
+'sheng'ti'yu'chang 省体育场
+'shi'tu'shu'guan 市图书馆
+'wei'yi'jie 纬一街
+'xiao'zhai 小寨
+'xing'zheng'zhong'xin 行政中心
+'yong'ning'men 永宁门
+'yun'dong'gong'yuan 运动公园
+'zhong'lou 钟楼

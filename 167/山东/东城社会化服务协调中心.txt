@@ -1,0 +1,6 @@
+'bin'zhou'she'hui'hua'fu'wu'xie'tiao'zhong'xin 滨州社会化服务协调中心
+'dong'cheng'she'hui'hua'fu'wu'xie'tiao'zhong'xin 东城社会化服务协调中心
+'gang'qu'she'hui'hua'fu'wu'xie'tiao'zhong'xin 港区社会化服务协调中心
+'he'kou'she'hui'hua'fu'wu'xie'tiao'zhong'xin 河口社会化服务协调中心
+'ken'li'she'hui'hua'fu'wu'xie'tiao'zhong'xin 垦利社会化服务协调中心
+'xi'cheng'she'hui'hua'fu'wu'xie'tiao'zhong'xin 西城社会化服务协调中心

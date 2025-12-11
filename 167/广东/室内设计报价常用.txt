@@ -1,0 +1,15 @@
+'cha'zuo'bu'zhi'tu 插座布置图
+'chai'qiang'bu'zhi'tu 拆墙布置图
+'deng'ju'chi'cun'tu 灯具尺寸图
+'di'mian'bu'zhi'tu 地面布置图
+'di'mian'chi'cun'tu 地面尺寸图
+'di'mian'mian'ji'tu 地面面积图
+'kai'guan'bu'zhi'tu 开关布置图
+'ping'mian'bu'zhi'tu 平面布置图
+'ping'mian'chi'cun'tu 平面尺寸图
+'ping'mian'yi'gui'tu 平面衣柜图
+'qi'qiang'bu'zhi'tu 砌墙布置图
+'shui'lu'bu'zhi'tu 水路布置图
+'tian'hua'bu'zhi'tu 天花布置图
+'tian'hua'chi'cun'tu 天花尺寸图
+'yuan'shi'bu'zhi'tu 原始布置图

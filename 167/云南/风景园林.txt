@@ -1,0 +1,10 @@
+'cheng'shi'gui'hua 城市规划
+'cheng'shi'lv'hua 城市绿化
+'cheng'xiang'gui'hua 城乡规划
+'cheng'xiang'jian'she 城乡建设
+'feng'jing'ming'sheng 风景名胜
+'feng'jing'yuan'lin 风景园林
+'hong'he'yuan'lin 红河园林
+'yuan'lin'lv'hua 园林绿化
+'yun'nan'yuan'lin 云南园林
+'zhong'guo'yuan'lin 中国园林

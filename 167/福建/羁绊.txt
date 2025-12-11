@@ -1,0 +1,6 @@
+'fu'zhou 福州
+'long'yan 龙岩
+'pu'tian 莆田
+'san'ming 三明
+'xia'men 厦门
+'zhang'zhou 漳州

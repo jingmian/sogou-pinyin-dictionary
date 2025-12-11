@@ -1,0 +1,12 @@
+'li'shi 李市
+'li'shi'ba 李市坝
+'li'shi'chang'zhen 李市场镇
+'li'shi'he'ba'jie 李市河坝街
+'li'shi'jia'you'zhan 李市加油站
+'li'shi'san'jiao'ba 李市三角坝
+'li'shi'ting'che'chang 李市停车场
+'li'shi'yi'jie 李市壹街
+'li'shi'zhen 李市镇
+'li'shi'zhen'xin'chang'lu'kou 李市镇新昌路口
+'li'shi'zheng'fu 李市政府
+'li'shi'zhuan'pan 李市转盘

@@ -1,0 +1,5 @@
+'bei'jing'shi'gong'shang'xing'zheng'guan'li'ju 北京市工商行政管理局
+'bei'jing'shi'shi'chang'jian'du'guan'li'ju 北京市市场监督管理局
+'chao'yang'qu'shi'chang'jian'du'guan'li'ju 朝阳区市场监督管理局
+'shang'hai'shi'gong'shang'xing'zheng'guan'li'ju 上海市工商行政管理局
+'shang'hai'shi'shi'chang'jian'du'guan'li'ju 上海市市场监督管理局
